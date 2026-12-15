@@ -90,6 +90,7 @@ My Data Structures &amp; Algorithms solutions in Java with LeetCode practice.
 | [0125-valid-palindrome](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0151-reverse-words-in-a-string) |
 | [0224-basic-calculator](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0224-basic-calculator) |
+| [0242-valid-anagram](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0383-ransom-note) |
@@ -108,6 +109,7 @@ My Data Structures &amp; Algorithms solutions in Java with LeetCode practice.
 | [0169-majority-element](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0169-majority-element) |
 | [0202-happy-number](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0202-happy-number) |
 | [0219-contains-duplicate-ii](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0219-contains-duplicate-ii) |
+| [0242-valid-anagram](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0290-word-pattern) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0380-insert-delete-getrandom-o1](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0380-insert-delete-getrandom-o1) |
@@ -125,6 +127,7 @@ My Data Structures &amp; Algorithms solutions in Java with LeetCode practice.
 | [0056-merge-intervals](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0242-valid-anagram) |
 | [0274-h-index](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0274-h-index) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/AryanRajVerma2412/DSA-Practice-/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
